@@ -1,10 +1,11 @@
-# Minimal React Boilerplate
+# Minimal React + TypeScript Boilerplate
 
-A bare-minimum React application setup with modern tooling and zero bloat.
+A bare-minimum React application setup with TypeScript, modern tooling and zero bloat.
 
 ## Features
 
 - ⚡ React 19.2.0
+- 📘 TypeScript 5.9+ for type safety
 - 📦 Webpack 5 for bundling
 - 🎨 CSS support
 - 🔥 Hot reload for development
@@ -75,19 +76,20 @@ npm run deploy
 ```
 src/
 ├── components/
-│   └── App.js          # Main App component
+│   └── App.tsx         # Main App component
 ├── styles/
 │   └── index.css       # Global styles
 ├── index.html          # HTML template
-└── index.js            # Application entry point
+└── index.tsx           # Application entry point
 ```
 
 ## What's Included
 
 - **React**: The core React library
 - **React DOM**: React rendering for the web
+- **TypeScript**: Static type checking
 - **Webpack**: Module bundler with dev server
-- **Babel**: JavaScript transpiler for JSX
+- **ts-loader**: TypeScript loader for Webpack
 - **CSS Loader**: For importing CSS files
 - **HTML Webpack Plugin**: Generates HTML file
 
